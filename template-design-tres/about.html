@@ -1,0 +1,659 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Pinnacle Academy</title>
+    <meta
+      name="description"
+      content="Learn about Pinnacle Academy's mission, vision, leadership team, and commitment to educational excellence."
+    />
+
+    <!-- External Resources -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Custom Styles -->
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header" id="header">
+      <nav class="nav container">
+        <div class="nav__logo">
+          <!-- <h2>Pinnacle Academy</h2> -->
+          <img src="/assets/images/logo.png" alt="Navigation logo" />
+        </div>
+
+        <div class="nav__menu" id="nav-menu">
+          <ul class="nav__list">
+            <li class="nav__item">
+              <a href="index.html" class="nav__link">Home</a>
+            </li>
+            <li class="nav__item">
+              <a href="about.html" class="nav__link active">About</a>
+            </li>
+            <li class="nav__item">
+              <a href="courses.html" class="nav__link">Courses</a>
+            </li>
+            <li class="nav__item">
+              <a href="admissions.html" class="nav__link">Admissions</a>
+            </li>
+            <li class="nav__item">
+              <a href="contact.html" class="nav__link">Contact</a>
+            </li>
+            <li class="nav__item">
+              <a href="blog.html" class="nav__link">Blog</a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="nav__toggle" id="nav-toggle">
+          <i class="fas fa-bars"></i>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main style="padding-top: 70px">
+      <!-- Hero Section -->
+      <section
+        class="hero section"
+        style="
+          min-height: 50vh;
+          background: linear-gradient(
+              135deg,
+              rgba(26, 54, 93, 0.9) 0%,
+              rgba(44, 82, 130, 0.8) 100%
+            ),
+            url('https://placehold.co/1920x600/1a365d/ffffff?text=About+Pinnacle+Academy')
+              center/cover;
+        "
+      >
+        <div class="container">
+          <div class="hero__content" style="color: white; text-align: center">
+            <h1
+              class="hero__title"
+              style="font-size: 3rem; margin-bottom: 1rem"
+            >
+              About Pinnacle Academy
+            </h1>
+            <p class="hero__subtitle">
+              Pioneering excellence in education for over two decades
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mission & Vision Section -->
+      <section class="section" id="mission">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Our Mission & Vision</h2>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+              gap: 3rem;
+              margin-bottom: 3rem;
+            "
+          >
+            <div
+              style="
+                background: white;
+                padding: 2.5rem;
+                border-radius: 12px;
+                box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+              "
+            >
+              <div
+                style="
+                  width: 80px;
+                  height: 80px;
+                  background: linear-gradient(135deg, #1a365d 0%, #2c5282 100%);
+                  border-radius: 50%;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  margin-bottom: 1.5rem;
+                "
+              >
+                <i
+                  class="fas fa-bullseye"
+                  style="color: white; font-size: 2rem"
+                ></i>
+              </div>
+              <h3
+                style="
+                  font-size: 1.5rem;
+                  color: #1a365d;
+                  margin-bottom: 1rem;
+                  font-weight: 600;
+                "
+              >
+                Our Mission
+              </h3>
+              <p style="color: #4a5568; line-height: 1.7">
+                To provide world-class education that empowers students with
+                knowledge, skills, and values necessary to excel in their chosen
+                fields and contribute meaningfully to society. We are committed
+                to fostering innovation, critical thinking, and lifelong
+                learning.
+              </p>
+            </div>
+
+            <div
+              style="
+                background: white;
+                padding: 2.5rem;
+                border-radius: 12px;
+                box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+              "
+            >
+              <div
+                style="
+                  width: 80px;
+                  height: 80px;
+                  background: linear-gradient(135deg, #d69e2e 0%, #b7791f 100%);
+                  border-radius: 50%;
+                  display: flex;
+                  align-items: center;
+                  justify-content: center;
+                  margin-bottom: 1.5rem;
+                "
+              >
+                <i class="fas fa-eye" style="color: white; font-size: 2rem"></i>
+              </div>
+              <h3
+                style="
+                  font-size: 1.5rem;
+                  color: #1a365d;
+                  margin-bottom: 1rem;
+                  font-weight: 600;
+                "
+              >
+                Our Vision
+              </h3>
+              <p style="color: #4a5568; line-height: 1.7">
+                To be recognized globally as a premier educational institution
+                that shapes future leaders, drives innovation, and creates
+                positive impact in communities worldwide. We envision a future
+                where our graduates lead transformative change in their
+                respective industries.
+              </p>
+            </div>
+          </div>
+
+          <!-- Our Story -->
+          <div
+            style="
+              background: #f7fafc;
+              padding: 3rem;
+              border-radius: 12px;
+              text-align: center;
+            "
+          >
+            <h3
+              style="
+                font-size: 2rem;
+                color: #1a365d;
+                margin-bottom: 2rem;
+                font-weight: 600;
+              "
+            >
+              Our Story
+            </h3>
+            <p
+              style="
+                color: #4a5568;
+                line-height: 1.8;
+                font-size: 1.1rem;
+                max-width: 800px;
+                margin: 0 auto;
+              "
+            >
+              Founded in 2002 with a vision to transform education, Pinnacle
+              Academy began as a small institute with just 50 students. Today,
+              we proudly serve over 5,000 students across multiple programs and
+              have graduated more than 15,000 successful professionals who are
+              making their mark globally. Our journey has been one of continuous
+              growth, innovation, and unwavering commitment to excellence.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <!-- Leadership Team Section -->
+      <section class="section section--alt" id="team">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Leadership Team</h2>
+            <p class="section__subtitle">
+              Meet the experienced professionals who guide our institution
+            </p>
+          </div>
+
+          <div class="team__grid">
+            <div class="team__card">
+              <img
+                src="https://placehold.co/200x200/1a365d/ffffff?text=Dr.+Sarah+Wilson"
+                alt="Dr. Sarah Wilson, Chancellor"
+                class="team__image"
+              />
+              <h3 class="team__name">Dr. Sarah Wilson</h3>
+              <p class="team__title">Chancellor</p>
+              <p class="team__description">
+                With over 25 years in educational leadership, Dr. Wilson brings
+                extensive experience in curriculum development and institutional
+                growth. She holds a Ph.D. in Educational Administration from
+                Harvard University.
+              </p>
+            </div>
+
+            <div class="team__card">
+              <img
+                src="https://placehold.co/200x200/1a365d/ffffff?text=Prof.+Michael+Chen"
+                alt="Prof. Michael Chen, Academic Director"
+                class="team__image"
+              />
+              <h3 class="team__name">Prof. Michael Chen</h3>
+              <p class="team__title">Academic Director</p>
+              <p class="team__description">
+                Prof. Chen oversees all academic programs and faculty
+                development initiatives. He has published over 50 research
+                papers and holds expertise in modern pedagogical methods and
+                educational technology.
+              </p>
+            </div>
+
+            <div class="team__card">
+              <img
+                src="https://placehold.co/200x200/1a365d/ffffff?text=Dr.+Emily+Rodriguez"
+                alt="Dr. Emily Rodriguez, Dean of Students"
+                class="team__image"
+              />
+              <h3 class="team__name">Dr. Emily Rodriguez</h3>
+              <p class="team__title">Dean of Students</p>
+              <p class="team__description">
+                Dr. Rodriguez is responsible for student affairs, counseling
+                services, and campus life. She specializes in student psychology
+                and has been instrumental in developing our student support
+                programs.
+              </p>
+            </div>
+
+            <div class="team__card">
+              <img
+                src="https://placehold.co/200x200/1a365d/ffffff?text=Mr.+David+Thompson"
+                alt="Mr. David Thompson, Director of Operations"
+                class="team__image"
+              />
+              <h3 class="team__name">Mr. David Thompson</h3>
+              <p class="team__title">Director of Operations</p>
+              <p class="team__description">
+                Mr. Thompson manages all operational aspects of the institution,
+                including facilities, technology infrastructure, and
+                administrative services. He has an MBA from Wharton Business
+                School.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Campus Gallery Section -->
+      <section class="section" id="campus">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Our Campus</h2>
+            <p class="section__subtitle">
+              Explore our state-of-the-art facilities and beautiful campus
+              environment
+            </p>
+          </div>
+
+          <div class="gallery__grid">
+            <div class="gallery__item">
+              <img
+                src="https://placehold.co/400x300/1a365d/ffffff?text=Main+Building"
+                alt="Main academic building with modern architecture"
+              />
+            </div>
+            <div class="gallery__item">
+              <img
+                src="https://placehold.co/400x300/1a365d/ffffff?text=Library"
+                alt="Modern library with study spaces and digital resources"
+              />
+            </div>
+            <div class="gallery__item">
+              <img
+                src="https://placehold.co/400x300/1a365d/ffffff?text=Laboratory"
+                alt="Advanced science laboratory with modern equipment"
+              />
+            </div>
+            <div class="gallery__item">
+              <img
+                src="https://placehold.co/400x300/1a365d/ffffff?text=Computer+Lab"
+                alt="Computer laboratory with latest technology"
+              />
+            </div>
+            <div class="gallery__item">
+              <img
+                src="https://placehold.co/400x300/1a365d/ffffff?text=Auditorium"
+                alt="Modern auditorium for events and presentations"
+              />
+            </div>
+            <div class="gallery__item">
+              <img
+                src="https://placehold.co/400x300/1a365d/ffffff?text=Campus+Grounds"
+                alt="Beautiful campus grounds with landscaping"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Accreditations Section -->
+      <section class="section section--alt" id="accreditations">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Accreditations & Affiliations</h2>
+            <p class="section__subtitle">
+              Our commitment to excellence is recognized by leading educational
+              bodies
+            </p>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+              gap: 2rem;
+              align-items: center;
+            "
+          >
+            <div
+              style="
+                background: white;
+                padding: 2rem;
+                border-radius: 12px;
+                text-align: center;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+              "
+            >
+              <img
+                src="https://placehold.co/150x100/1a365d/ffffff?text=NAAC+A+"
+                alt="NAAC A+ Accreditation"
+                style="max-width: 100%; height: auto; margin-bottom: 1rem"
+              />
+              <h4
+                style="color: #1a365d; font-weight: 600; margin-bottom: 0.5rem"
+              >
+                NAAC A+ Accredited
+              </h4>
+              <p style="color: #4a5568; font-size: 0.9rem">
+                National Assessment and Accreditation Council
+              </p>
+            </div>
+
+            <div
+              style="
+                background: white;
+                padding: 2rem;
+                border-radius: 12px;
+                text-align: center;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+              "
+            >
+              <img
+                src="https://placehold.co/150x100/1a365d/ffffff?text=UGC+Approved"
+                alt="UGC Approved Institution"
+                style="max-width: 100%; height: auto; margin-bottom: 1rem"
+              />
+              <h4
+                style="color: #1a365d; font-weight: 600; margin-bottom: 0.5rem"
+              >
+                UGC Approved
+              </h4>
+              <p style="color: #4a5568; font-size: 0.9rem">
+                University Grants Commission
+              </p>
+            </div>
+
+            <div
+              style="
+                background: white;
+                padding: 2rem;
+                border-radius: 12px;
+                text-align: center;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+              "
+            >
+              <img
+                src="https://placehold.co/150x100/1a365d/ffffff?text=ISO+Certified"
+                alt="ISO 9001:2015 Certified"
+                style="max-width: 100%; height: auto; margin-bottom: 1rem"
+              />
+              <h4
+                style="color: #1a365d; font-weight: 600; margin-bottom: 0.5rem"
+              >
+                ISO 9001:2015
+              </h4>
+              <p style="color: #4a5568; font-size: 0.9rem">
+                Quality Management System
+              </p>
+            </div>
+
+            <div
+              style="
+                background: white;
+                padding: 2rem;
+                border-radius: 12px;
+                text-align: center;
+                box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+              "
+            >
+              <img
+                src="https://placehold.co/150x100/1a365d/ffffff?text=AICTE+Approved"
+                alt="AICTE Approved Programs"
+                style="max-width: 100%; height: auto; margin-bottom: 1rem"
+              />
+              <h4
+                style="color: #1a365d; font-weight: 600; margin-bottom: 0.5rem"
+              >
+                AICTE Approved
+              </h4>
+              <p style="color: #4a5568; font-size: 0.9rem">
+                All India Council for Technical Education
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Statistics Section -->
+      <section class="section" id="stats">
+        <div class="container">
+          <div class="section__header">
+            <h2 class="section__title">Our Achievements</h2>
+            <p class="section__subtitle">
+              Numbers that reflect our commitment to excellence
+            </p>
+          </div>
+
+          <div
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+              gap: 2rem;
+            "
+          >
+            <div style="text-align: center; padding: 2rem">
+              <div
+                style="
+                  font-size: 3rem;
+                  font-weight: 700;
+                  color: #d69e2e;
+                  margin-bottom: 0.5rem;
+                "
+              >
+                15,000+
+              </div>
+              <h4
+                style="color: #1a365d; font-weight: 600; margin-bottom: 0.5rem"
+              >
+                Alumni Network
+              </h4>
+              <p style="color: #4a5568">Successful graduates worldwide</p>
+            </div>
+
+            <div style="text-align: center; padding: 2rem">
+              <div
+                style="
+                  font-size: 3rem;
+                  font-weight: 700;
+                  color: #d69e2e;
+                  margin-bottom: 0.5rem;
+                "
+              >
+                95%
+              </div>
+              <h4
+                style="color: #1a365d; font-weight: 600; margin-bottom: 0.5rem"
+              >
+                Placement Rate
+              </h4>
+              <p style="color: #4a5568">Students placed in top companies</p>
+            </div>
+
+            <div style="text-align: center; padding: 2rem">
+              <div
+                style="
+                  font-size: 3rem;
+                  font-weight: 700;
+                  color: #d69e2e;
+                  margin-bottom: 0.5rem;
+                "
+              >
+                200+
+              </div>
+              <h4
+                style="color: #1a365d; font-weight: 600; margin-bottom: 0.5rem"
+              >
+                Industry Partners
+              </h4>
+              <p style="color: #4a5568">Companies collaborating with us</p>
+            </div>
+
+            <div style="text-align: center; padding: 2rem">
+              <div
+                style="
+                  font-size: 3rem;
+                  font-weight: 700;
+                  color: #d69e2e;
+                  margin-bottom: 0.5rem;
+                "
+              >
+                50+
+              </div>
+              <h4
+                style="color: #1a365d; font-weight: 600; margin-bottom: 0.5rem"
+              >
+                Programs
+              </h4>
+              <p style="color: #4a5568">Comprehensive course offerings</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__content">
+          <div class="footer__section">
+            <div class="footer__logo">
+              <h3>Pinnacle Academy</h3>
+              <p class="footer__description">
+                Shaping future leaders through excellence in education,
+                innovation, and personal development.
+              </p>
+            </div>
+          </div>
+
+          <div class="footer__section">
+            <h4 class="footer__title">Quick Links</h4>
+            <ul class="footer__links">
+              <li><a href="about.html">About Us</a></li>
+              <li><a href="courses.html">Courses</a></li>
+              <li><a href="admissions.html">Admissions</a></li>
+              <li><a href="contact.html">Contact</a></li>
+              <li><a href="blog.html">News & Events</a></li>
+            </ul>
+          </div>
+
+          <div class="footer__section">
+            <h4 class="footer__title">Contact Info</h4>
+            <div class="footer__contact">
+              <div class="contact__item">
+                <i class="fas fa-map-marker-alt"></i>
+                <span>123 Education Street<br />Learning City, LC 12345</span>
+              </div>
+              <div class="contact__item">
+                <i class="fas fa-phone"></i>
+                <span>+1 (555) 123-4567</span>
+              </div>
+              <div class="contact__item">
+                <i class="fas fa-envelope"></i>
+                <span>info@pinnacleacademy.edu</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="footer__section">
+            <h4 class="footer__title">Newsletter</h4>
+            <p class="footer__newsletter-text">
+              Subscribe to get updates on admissions, events, and news.
+            </p>
+            <form class="newsletter__form" id="newsletter-form">
+              <input type="email" placeholder="Your email address" required />
+              <button type="submit" class="btn btn--primary">Subscribe</button>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__social">
+            <a href="#" aria-label="Facebook"
+              ><i class="fab fa-facebook-f"></i
+            ></a>
+            <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" aria-label="LinkedIn"
+              ><i class="fab fa-linkedin-in"></i
+            ></a>
+            <a href="#" aria-label="Instagram"
+              ><i class="fab fa-instagram"></i
+            ></a>
+          </div>
+          <div class="footer__copyright">
+            <p>&copy; 2024 Pinnacle Academy. All rights reserved.</p>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+  </body>
+</html>
